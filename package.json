@@ -1,0 +1,44 @@
+{
+  "name": "x-latest-posts",
+  "version": "1.0.0",
+  "description": "Fetch latest posts from a specified X (Twitter) account with multi-source fallback.",
+  "main": "scripts/fetch-x.mjs",
+  "exports": {
+    ".": "./scripts/fetch-x.mjs",
+    "./fetchers/*": "./src/fetchers/*.mjs",
+    "./src/*": "./src/*.mjs"
+  },
+  "bin": {
+    "x-latest-posts": "./scripts/fetch-x.mjs"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "rss",
+    "nitter",
+    "cli",
+    "social-media",
+    "scraper",
+    "fetcher"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaddioRabbit/x-latest-posts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RaddioRabbit/x-latest-posts/issues"
+  },
+  "homepage": "https://github.com/RaddioRabbit/x-latest-posts#readme",
+  "dependencies": {
+    "playwright-core": "^1.59.1"
+  }
+}

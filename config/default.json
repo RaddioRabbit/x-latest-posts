@@ -1,0 +1,12 @@
+{
+  "nitter_instances": [
+    "https://nitter.privacydev.net",
+    "https://nitter.catsarch.com",
+    "https://nitter.perennialte.ch"
+  ],
+  "nitter_timeout_ms": 12000,
+  "api_timeout_ms": 15000,
+  "browser_timeout_ms": 30000,
+  "max_limit": 50,
+  "default_limit": 20
+}
